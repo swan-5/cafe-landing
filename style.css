@@ -2,6 +2,8 @@
 html { scroll-behavior: smooth; }
 body { font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #3b2a20; background: #fffaf3; line-height: 1.6; }
 
+.top-banner { text-align: center; padding: 10px 8%; background: #e8a65d; color: #3b2a20; font-weight: 700; font-size: .9rem; }
+
 .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; position: sticky; top: 0; background: #fffaf3ee; backdrop-filter: blur(6px); }
 .logo { font-weight: 700; font-size: 1.3rem; }
 .nav a { margin-left: 24px; color: #3b2a20; text-decoration: none; }
