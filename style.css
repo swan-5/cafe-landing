@@ -1,0 +1,28 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #3b2a20; background: #fffaf3; line-height: 1.6; }
+
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; position: sticky; top: 0; background: #fffaf3ee; backdrop-filter: blur(6px); }
+.logo { font-weight: 700; font-size: 1.3rem; }
+.nav a { margin-left: 24px; color: #3b2a20; text-decoration: none; }
+.nav a:hover { color: #b5651d; }
+
+.hero { text-align: center; padding: 120px 8%; background: linear-gradient(135deg, #6f4e37, #3b2a20); color: #fff; }
+.hero h1 { font-size: 3rem; margin-bottom: 20px; line-height: 1.3; }
+.hero p { opacity: .85; margin-bottom: 32px; }
+.btn { display: inline-block; padding: 14px 32px; background: #e8a65d; color: #3b2a20; border-radius: 999px; text-decoration: none; font-weight: 700; }
+.btn:hover { background: #f1b878; }
+
+.section { padding: 80px 8%; text-align: center; }
+.section.alt { background: #f3e6d3; }
+.section h2 { font-size: 2rem; margin-bottom: 36px; }
+.text { max-width: 560px; margin: 0 auto; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto; }
+.card { background: #fff; padding: 32px 16px; border-radius: 16px; box-shadow: 0 4px 14px #0000000f; }
+.card span { font-size: 2.4rem; }
+.card h3 { margin: 12px 0 4px; }
+
+footer { text-align: center; padding: 28px; font-size: .85rem; background: #3b2a20; color: #d9c7b0; }
+
+@media (max-width: 600px) { .hero h1 { font-size: 2.1rem; } .nav a { margin-left: 14px; } }
